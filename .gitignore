@@ -1,0 +1,4 @@
+/build/
+/windows-packager
+*.qcow2
+*.iso

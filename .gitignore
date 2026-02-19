@@ -2,3 +2,5 @@
 /windows-packager
 *.qcow2
 *.iso
+
+*.msi
